@@ -1,2 +1,14 @@
+# Taramaya izin veriliyor, INDEKSLEMEYE degil.
+#
+# Sayfayi aramadan uzak tutan sey index.html icindeki
+#   <meta name="robots" content="noindex, nofollow">
+# etiketidir. Bu etiketin ise yaramasi icin tarayicinin sayfayi
+# OKUYABILMESI gerekir. "Disallow: /" yazarsak tarayici sayfayi hic
+# acamaz, noindex'i goremez ve adres yine sonuclarda cikabilir.
+#
+# Ayrica WhatsApp/Telegram gibi uygulamalarin link onizleme karti
+# da bu izne bagli. Link paylasilarak dagitilan bir sayfa oldugu icin
+# onizleme calissin istiyoruz.
+
 User-agent: *
-Disallow: /
+Allow: /

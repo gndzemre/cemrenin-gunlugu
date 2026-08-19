@@ -4,37 +4,364 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Cemre'nin Günlüğü</title>
-  <meta name="description" content="Kişisel günlük.">
-  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#fff1f8">
+
+  <title>Cemre'nin Kullanım Kılavuzu</title>
+  <meta name="description" content="İkizler burcu bir insanın resmî kullanım kılavuzu. Teknik özellikler, uyarılar ve bakım talimatları içerir.">
+
+  <!-- link paylaşıldığında çıkan önizleme kartı -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cemre'nin Kullanım Kılavuzu">
+  <meta property="og:description" content="Teknik özellikler, kullanım uyarıları ve bakım talimatları. Okumadan bana bulaşma.">
+  <meta property="og:image" content="https://gndzemre.github.io/cemrenin-gunlugu/gorsel/onizleme.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="ikon.svg" type="image/svg+xml">
+  <link rel="preload" href="font/grandstander.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="font/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero">
+  <span class="parilti"    style="top: 1.5rem; right: 7%;"    aria-hidden="true">✦</span>
+  <span class="parilti p2" style="bottom: 1.2rem; left: 6%;"  aria-hidden="true">✦</span>
+  <span class="parilti p3" style="top: 4.5rem; left: 4%;"     aria-hidden="true">✦</span>
+
+  <div class="kutu hero-ic">
+    <div class="acilis">
+      <span class="hero-yildiz">♊ İkizler burcu &middot; dikkatli yaklaş</span>
+      <p class="hero-selam">Merhaba, ben</p>
+      <h1 class="hero-ad">Cemre</h1>
+      <p class="hero-lead">
+        Aynı anda iki kişiyim ve ikisi de fena halde tatlı. Sadece birinin sabrı var,
+        o da bugün izinli. Burası benim <strong>resmî kullanım kılavuzum</strong> —
+        bana bulaşmadan önce okumanı tavsiye ederim.
+      </p>
+      <p class="hero-not">sonuna kadar oku, sınav var</p>
+    </div>
+
+    <figure class="foto hero-foto egik-sag">
+      <picture>
+        <source srcset="gorsel/cemre-1.webp" type="image/webp">
+        <img src="gorsel/cemre-1.jpg" width="820" height="1458"
+             alt="Cemre, pudra pembe kıyafetiyle bir sanat galerisinde gülümsüyor.">
+      </picture>
+      <figcaption>evet, bu kombini planladım</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+
   <!-- ============================================================
-       YER TUTUCU İSKELET — içerik ve tasarım yönü gelince
-       bu gövde baştan yazılacak. Bölüm sırası da değişebilir.
+       1 — TEKNİK ÖZELLİKLER
        ============================================================ -->
+  <section class="bolum bant bant--lila">
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 1</span>
+        <h2 class="bolum-baslik">Teknik Özellikler</h2>
+        <p class="bolum-alt">Üretim yılı gizlidir, sormaya çalışma.</p>
+      </div>
 
-  <header class="ust">
-    <h1 class="ad">Cemre</h1>
-    <p class="alt-baslik">yer tutucu — içerik bekleniyor</p>
-  </header>
+      <div class="kunye gelir">
+        <div class="kunye-satir">
+          <span class="kunye-ad">Kişilik sayısı</span>
+          <span class="kunye-deger">2. İkisi de garanti kapsamında, biri ek ücretli.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Enerji</span>
+          <span class="kunye-deger">Sınırsız. Kapatma düğmesini takmayı unutmuşlar.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Susma süresi</span>
+          <span class="kunye-deger">Ölçülemedi. Ölçmeye çalışan ekip yoruldu.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Sıkılma eşiği</span>
+          <span class="kunye-deger">4 dakika. İyi günümde 6.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Fikir değiştirme hızı</span>
+          <span class="kunye-deger">Anında. Önceden haber verilmez, sen uyum sağlarsın.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Aynı anda yapılan iş</span>
+          <span class="kunye-deger">5. Dördü biter, biri efsane olur.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Laf yetiştirme</span>
+          <span class="kunye-deger">Fabrika ayarı. Kapatılamıyor, denendi.</span>
+        </div>
+        <div class="kunye-satir">
+          <span class="kunye-ad">Hafıza</span>
+          <span class="kunye-deger">Sınırsız depolama. Sen unutursun, ben arşivlerim.</span>
+        </div>
 
-  <main class="govde">
-    <section class="giris">
-      <p>Bu sayfa henüz boş. İçerik geldiğinde burası yeniden yazılacak.</p>
-    </section>
+        <div class="ruh">
+          <span class="ruh-ad">Bugünkü ruh hâlim</span>
+          <span class="ruh-deger" id="ruh">yükleniyor…</span>
+          <button class="ruh-yenile" type="button" id="ruh-yenile">değişti bile ↻</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section class="yazilar" id="yazilar">
-      <!-- yazı kartları buraya -->
-    </section>
-  </main>
+  <!-- ============================================================
+       2 — İKİ KİŞİLİK SİSTEMİ  (imza öğesi)
+       ============================================================ -->
+  <section class="bolum">
+    <span class="parilti p2" style="top: 1.6rem; right: 8%;" aria-hidden="true">✦</span>
 
-  <footer class="dip">
-    <p>&copy; <span id="yil"></span></p>
-  </footer>
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 2</span>
+        <h2 class="bolum-baslik">İki Kişilik Sistemi</h2>
+        <p class="bolum-alt">İki yüzlü değilim. İki kişiliğim. Aradaki farkı bilmeyenle konuşmuyorum.</p>
+      </div>
 
-  <script src="src/app.js"></script>
+      <div class="ikiz-alan gelir">
+        <div class="ikiz" id="ikiz">
+          <div class="ikiz-ic">
+
+            <div class="ikiz-yuz ikiz-on" id="yuz-1">
+              <span class="ikiz-no">1</span>
+              <h3 class="ikiz-ad">Neşeli Olan</h3>
+              <p class="ikiz-metin">
+                Güler, sarılır, herkesle iki dakikada tanışır.
+              </p>
+              <p class="ikiz-metin">
+                Bahçede uğur böceği görse "aaa" diye bağırır. Yolda tanımadığı bir
+                kediye üç dakika ayırır. Sen anlatırken gerçekten dinler — hem de
+                gözlerinin içine bakarak.
+              </p>
+              <p class="ikiz-metin">
+                Üzgün olduğunu söylemene gerek yok. Yüzünden anlar, gelir yanına oturur.
+              </p>
+              <span class="ikiz-rozet">varsayılan ayar</span>
+            </div>
+
+            <div class="ikiz-yuz ikiz-arka" id="yuz-2">
+              <span class="ikiz-no">2</span>
+              <h3 class="ikiz-ad">Diğeri</h3>
+              <p class="ikiz-metin">
+                Bağırmam. Bağıranlar acemidir.
+              </p>
+              <p class="ikiz-metin">
+                Ben üç hafta önce kurduğun cümleyi kelimesi kelimesine tekrar ederim.
+                Tarihiyle. Saatiyle. O sırada yanında kim vardı, onunla beraber.
+                Sen daha ilk cümleni toparlarken benim üçüncü delilim masada olur.
+              </p>
+              <p class="ikiz-metin">
+                Kapıyı arkandan kapattım. Oturalım, konuşacağız.
+              </p>
+              <span class="ikiz-rozet">buraya kendi isteğinle geldin</span>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="cevir" type="button" id="cevir" aria-controls="ikiz" aria-pressed="false">
+          Diğerine geç ↻
+        </button>
+        <p class="ikiz-ipucu">karta da dokunabilirsin, ısırmaz — bugünlük</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3 — SÜPER GÜÇLER
+       ============================================================ -->
+  <section class="bolum bant bant--pembe">
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 3</span>
+        <h2 class="bolum-baslik">Süper Güçlerim</h2>
+        <p class="bolum-alt">Mütevazı olmayacağım, kılavuz bu.</p>
+      </div>
+
+      <div class="ikili">
+        <ul class="liste ikili-metin gelir">
+          <li><b>Sınırsız sohbet</b>Dört saatlik yolda hiç susmam. Bu bir kusur değil, yetenek. İnanmıyorsan yol arkadaşlarıma sor — ama uzun sürer.</li>
+          <li><b>Anında uyum</b>Girdiğim ortamın enerjisine üç saniyede geçerim. Düğün de olur, taziye de, ikisinin arası da.</li>
+          <li><b>Hızlı zekâ</b>Sen cümleni bitirmeden cevabım hazırdır. Bazen sen daha başlamadan.</li>
+          <li><b>Sonsuz merak</b>Bahçedeki uğur böceğine coşarım. Kimse anlamaz. Ben yine coşarım.</li>
+          <li><b>Yürüyen arşiv</b>Kimsenin bilmediği bir konu aç; sana kırk dakika anlatırım, sonunda kaynak da veririm.</li>
+          <li><b>Herkesi tanırım</b>Mahalledeki esnaf, kuaförün kızı, otobüsteki teyze. Hepsiyle ayrı muhabbetim var.</li>
+        </ul>
+
+        <figure class="foto foto--lila egik-sol gelir">
+          <picture>
+            <source srcset="gorsel/cemre-2.webp" type="image/webp">
+            <img src="gorsel/cemre-2.jpg" width="700" height="1244" loading="lazy"
+                 alt="Cemre, gün batımında dışarıda, açık yeşil kıyafetiyle gülümsüyor.">
+          </picture>
+          <figcaption>bu fotoğrafta sakin duruyorum, kanma</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4 — KULLANIM UYARILARI
+       ============================================================ -->
+  <section class="bolum bant bant--limon">
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 4</span>
+        <h2 class="bolum-baslik">Kullanım Uyarıları</h2>
+        <p class="bolum-alt">Bu bölümü atlarsan sorumluluk kabul etmiyorum.</p>
+      </div>
+
+      <div class="ikili ikili--ters">
+        <figure class="foto egik-sag gelir">
+          <picture>
+            <source srcset="gorsel/cemre-3.webp" type="image/webp">
+            <img src="gorsel/cemre-3.jpg" width="700" height="1244" loading="lazy"
+                 alt="Cemre, ekose desenli şalıyla hafif muzip bir ifadeyle bakıyor.">
+          </picture>
+          <figcaption>bu bakışı gördüysen geç kaldın</figcaption>
+        </figure>
+
+        <ul class="liste liste--uyari ikili-metin gelir">
+          <li><b>Beni sıkma</b>Sıkılırsam giderim. Nereye gittiğimi ben de bilmiyorum, aramaya kalkma.</li>
+          <li><b>Tartışmaya girme</b>Sen haklı olsan bile kaybedersin. Çünkü ben senin iki yıl önce ne dediğini hatırlıyorum, sen dün ne yediğini hatırlamıyorsun.</li>
+          <li><b>"Sakin ol" deme</b>Denendi. Sonuçlar kayıtlara geçti. Kayıtlar da bende.</li>
+          <li><b>Özgürlüğümü kısıtlama</b>Kapıyı kaparsan pencereyi ararım. Pencereyi de kaparsan yeni bir kişilik açarım.</li>
+          <li><b>Kararsızken acele ettirme</b>Karar veriyorum. Sadece hepsini aynı anda istiyorum, o kadar.</li>
+          <li><b>Sır ver, tutarım</b>Gerçekten tutarım. Ama yüzümü kontrol edemem; oradan yakalanırsın.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5 — BAKIM TALİMATLARI
+       ============================================================ -->
+  <section class="bolum">
+    <span class="parilti p3" style="top: 1.6rem; right: 8%;" aria-hidden="true">✦</span>
+
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 5</span>
+        <h2 class="bolum-baslik">Bakım Talimatları</h2>
+        <p class="bolum-alt">Çok şey istemiyorum. Sadece hepsini istiyorum.</p>
+      </div>
+
+      <ul class="liste gelir">
+        <li><b>Günde bir uzun sohbet</b>Kısa olursa idare ederim ama küserim. Baştan söylüyorum ki sonra şaşırma.</li>
+        <li><b>Ara sıra yeni bir yer</b>Aynı kafeye üçüncü gidişte gözlerimin ışığı sönüyor, elimde değil.</li>
+        <li><b>Beni gerçekten dinle</b>Kafa sallamak sayılmıyor. Anlamadığın bakışından belli oluyor.</li>
+        <li><b>Küçük de olsa sürpriz</b>Bir çikolata yeter. Ama iyisinden olsun, farkı anlarım.</li>
+        <li><b>Güldür</b>En kolay maddesi bu. Zaten yarısını ben hallediyorum.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6 — SINAV   (hero'daki "sonuna kadar oku, sınav var" sözünün karşılığı)
+       ============================================================ -->
+  <section class="bolum bant bant--lila">
+    <div class="kutu">
+      <div class="gelir">
+        <span class="etiket">Bölüm 6</span>
+        <h2 class="bolum-baslik">Sınav</h2>
+        <p class="bolum-alt">Söylemiştim. Kaçış yok, kopya da yok.</p>
+      </div>
+
+      <div class="sinav gelir" id="sinav">
+
+        <div class="soru" data-dogru="1">
+          <p class="soru-metin">1. Sıkılma eşiğim kaç dakika?</p>
+          <div class="secenekler">
+            <button class="secenek" type="button" data-i="0">40 dakika</button>
+            <button class="secenek" type="button" data-i="1">4 dakika</button>
+            <button class="secenek" type="button" data-i="2">Hiç sıkılmam</button>
+          </div>
+        </div>
+
+        <div class="soru" data-dogru="2">
+          <p class="soru-metin">2. Bana "sakin ol" dersen ne olur?</p>
+          <div class="secenekler">
+            <button class="secenek" type="button" data-i="0">Sakinleşirim</button>
+            <button class="secenek" type="button" data-i="1">Teşekkür ederim</button>
+            <button class="secenek" type="button" data-i="2">Denendi. Sonuçlar kayıtlara geçti.</button>
+          </div>
+        </div>
+
+        <div class="soru" data-dogru="0">
+          <p class="soru-metin">3. Tartışmada beni nasıl yenersin?</p>
+          <div class="secenekler">
+            <button class="secenek" type="button" data-i="0">Yenemezsin</button>
+            <button class="secenek" type="button" data-i="1">Haklı olarak</button>
+            <button class="secenek" type="button" data-i="2">Sesini yükselterek</button>
+          </div>
+        </div>
+
+        <div class="soru" data-dogru="2">
+          <p class="soru-metin">4. Aynı kafeye kaçıncı gidişte gözlerimin ışığı söner?</p>
+          <div class="secenekler">
+            <button class="secenek" type="button" data-i="0">Hiç sönmez</button>
+            <button class="secenek" type="button" data-i="1">Onuncu</button>
+            <button class="secenek" type="button" data-i="2">Üçüncü</button>
+          </div>
+        </div>
+
+        <div class="soru" data-dogru="1">
+          <p class="soru-metin">5. Beni mutlu etmenin en kolay yolu?</p>
+          <div class="secenekler">
+            <button class="secenek" type="button" data-i="0">Pahalı hediye</button>
+            <button class="secenek" type="button" data-i="1">Güldürmek</button>
+            <button class="secenek" type="button" data-i="2">Sessiz kalmak</button>
+          </div>
+        </div>
+
+        <p class="sinav-sonuc" id="sinav-sonuc" role="status" aria-live="polite">
+          Beş sorunun beşi de yukarıda cevaplı. Okumadıysan şimdi belli olacak.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GARANTİ
+       ============================================================ -->
+  <section class="bolum">
+    <div class="kutu">
+      <div class="garanti gelir">
+        <div class="muhur">Ömür<br>boyu<br>garantili</div>
+
+        <p class="garanti-metin">
+          Bu kadar özelliği tek kişide topladığım için ara sıra fazla gelebilirim.
+          Değişim ve iade yoktur. Garanti süresi ömür boyudur ve şartları
+          tamamen benim tarafımdan belirlenir.
+        </p>
+
+        <figure class="foto foto--lila garanti-foto egik-sol">
+          <picture>
+            <source srcset="gorsel/cemre-4.webp" type="image/webp">
+            <img src="gorsel/cemre-4.jpg" width="700" height="1244" loading="lazy"
+                 alt="Cemre, krem rengi şalıyla sıcak bir ifadeyle gülümsüyor.">
+          </picture>
+          <figcaption>gördün mü? tatlıyım.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="dip">
+  <p class="dip-not">bu sayfa, sırf gülümse diye yapıldı <span class="dip-kalp">♥</span></p>
+</footer>
+
+<script src="src/app.js"></script>
 </body>
 </html>

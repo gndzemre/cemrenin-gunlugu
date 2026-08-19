@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="İkizler">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#ff3d97" stroke="#3b1051" stroke-width="4"/>
+  <!-- İkizler işareti: iki dikey çubuk, üstte ve altta kavisli bağlar -->
+  <g fill="none" stroke="#fff1f8" stroke-width="6" stroke-linecap="round">
+    <path d="M24 18 V46"/>
+    <path d="M40 18 V46"/>
+    <path d="M18 16 Q32 10 46 16"/>
+    <path d="M18 48 Q32 54 46 48"/>
+  </g>
+</svg>
